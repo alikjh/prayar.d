@@ -1,0 +1,1 @@
+# prayar.d
